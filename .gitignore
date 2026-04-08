@@ -1,0 +1,16 @@
+# حساس files
+serviceAccountKey.json
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+flutter_code/android/app/google-services.json
